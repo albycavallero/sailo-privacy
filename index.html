@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sailo – Privacy</title>
+<meta name="description" content="Sailo: app per registrare le uscite in barca a vela e condividerle in un gruppo di amici. Norme sulla privacy.">
+<style>
+  :root { --bg: #f4f7f9; --card: #ffffff; --ink: #0d2331; --ink2: #4c6474; --line: #d5e0e6; --accent: #506d9c; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #071520; --card: #0e2130; --ink: #e3edf2; --ink2: #90a9b8; --line: #21384a; --accent: #8fb0e0; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 720px; margin: 0 auto; padding: 32px 16px 64px; }
+  header { display: flex; align-items: center; gap: 14px; margin-bottom: 8px; }
+  header svg { width: 52px; height: 52px; flex: none; }
+  h1 { font-size: 34px; margin: 0; letter-spacing: -0.01em; }
+  .sub { color: var(--ink2); margin: 0 0 28px; }
+  section { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 18px 20px; margin: 16px 0; }
+  h2 { font-size: 21px; margin: 0 0 8px; }
+  ul { padding-left: 20px; margin: 8px 0; }
+  li { margin: 4px 0; }
+  a { color: var(--accent); }
+  .small { color: var(--ink2); font-size: 15px; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <svg viewBox="0 0 64 64" aria-hidden="true"><path fill="#506D9C" d="M41 6C27 15 15 30 7 52c9-2 16-3 23-2l3 .5C33 36 35 20 41 6Zm2 11-5 33c6 1 11 3 18 1L43 17Z"/></svg>
+    <h1>Sailo</h1>
+  </header>
+  <p class="sub">App Android per registrare le uscite in barca a vela, ricavare il vento dalla traccia GPS e confrontarsi in un gruppo chiuso di amici. Non è in vendita, non ha pubblicità e non è pubblicata sugli store: si installa da un link ricevuto da chi gestisce il gruppo.</p>
+
+  <section>
+    <h2>Chi gestisce l’app</h2>
+    <p>Sailo è un progetto personale di <strong>Alberto</strong>. Per qualsiasi domanda sui tuoi dati scrivi a <a href="mailto:alby.cavallero@gmail.com">alby.cavallero@gmail.com</a>.</p>
+  </section>
+
+  <section>
+    <h2>Quali dati usa</h2>
+    <ul>
+      <li><strong>Account Google:</strong> nome, indirizzo email e foto del profilo, solo per farti accedere e mostrarti agli altri membri del gruppo. Sailo non riceve la password e non accede ad altri dati di Google.</li>
+      <li><strong>Posizione:</strong> la posizione GPS del telefono, <strong>anche quando l’app è chiusa o non in uso</strong>, ma solo tra “Avvia registrazione” e “Ferma registrazione”. Mentre registra, una notifica lo ricorda sempre. Serve a registrare la traccia dell’uscita con il telefono in tasca.</li>
+      <li><strong>Uscite:</strong> per le uscite che scegli di salvare, la traccia completa e i dati ricavati (orari, durata, miglia, direzione e intensità del vento, tratti a motore), più barca, vele ed efficienza che hai scelto.</li>
+      <li><strong>Gruppo:</strong> il gruppo in cui sei entrato e il tuo ruolo.</li>
+    </ul>
+    <p class="small">Una registrazione resta solo sul telefono finché non tocchi “Aggiungi alle mie uscite”.</p>
+  </section>
+
+  <section>
+    <h2>Chi li vede</h2>
+    <ul>
+      <li>Solo i <strong>membri del tuo gruppo</strong> vedono il tuo nome, la tua foto, la tua barca e le uscite che hai salvato, compresa la traccia completa. Nel gruppo si entra solo con un codice d’invito.</li>
+      <li>Chi non è nel gruppo non vede niente.</li>
+      <li>I dati non vengono venduti né usati per pubblicità o profilazione.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Dove sono e a chi passano</h2>
+    <ul>
+      <li><strong>Supabase</strong> conserva account, gruppi, uscite e tracce, su server nell’Unione Europea (Francoforte). <a href="https://supabase.com/privacy">Privacy di Supabase</a>.</li>
+      <li><strong>Google</strong> gestisce l’accesso con il tuo account. <a href="https://policies.google.com/privacy">Privacy di Google</a>.</li>
+      <li><strong>Open-Meteo</strong> riceve la zona approssimativa (circa 100 m) e le date dell’uscita, senza nessun dato su di te, per confrontare il vento con il modello meteo. <a href="https://open-meteo.com/en/terms">Condizioni di Open-Meteo</a>.</li>
+      <li><strong>OpenStreetMap</strong> fornisce le mappe sotto le tracce: il telefono scarica le immagini della zona mostrata. <a href="https://osmfoundation.org/wiki/Privacy_Policy">Privacy di OpenStreetMap</a>.</li>
+      <li><strong>Expo</strong> distribuisce gli aggiornamenti dell’app. <a href="https://expo.dev/privacy">Privacy di Expo</a>.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>Per quanto tempo e come cancellarli</h2>
+    <ul>
+      <li>I dati restano finché hai l’account.</li>
+      <li>Dentro l’app, in <strong>Profilo → Elimina il mio account e i miei dati</strong>, cancelli subito account, profilo, uscite e tracce dal gruppo e dal telefono. L’operazione non si può annullare.</li>
+      <li>Puoi anche chiedere la cancellazione scrivendo all’indirizzo qui sopra.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>I tuoi diritti</h2>
+    <p>Puoi chiedere in qualsiasi momento di vedere, correggere o cancellare i tuoi dati, scrivendo all’indirizzo qui sopra. Se pensi che i tuoi dati siano trattati in modo scorretto puoi rivolgerti al Garante per la protezione dei dati personali (<a href="https://www.garanteprivacy.it">garanteprivacy.it</a>).</p>
+  </section>
+
+  <p class="small">Ultimo aggiornamento: 18 novembre 2026.</p>
+</main>
+</body>
+</html>
